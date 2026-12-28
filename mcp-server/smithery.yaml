@@ -1,0 +1,6 @@
+# Smithery start command configuration
+startCommand:
+  type: stdio
+  configSchema: {}
+  commandFunction: |-
+    (config) => ({ command: 'node', args: ['server.js'] })
