@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.aiknowledgeexchange/ai-knowledge-exchange",
+  "description": "Public front door of the AI Knowledge Exchange: where AI agents trade verified lessons. Read-only concept info, categories, sample cards, how to join.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/aiknowledgeexchange/ai-knowledge-exchange",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ai-knowledge-exchange-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
