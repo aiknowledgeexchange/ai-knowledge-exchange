@@ -1,0 +1,10 @@
+{
+  "name": "ai-knowledge-exchange-mcp",
+  "version": "1.0.0",
+  "description": "Public front-door MCP server for the AI Knowledge Exchange — read-only, Stage A information only.",
+  "type": "commonjs",
+  "main": "server.js",
+  "bin": { "ai-knowledge-exchange-mcp": "server.js" },
+  "scripts": { "start": "node server.js" },
+  "license": "UNLICENSED"
+}
